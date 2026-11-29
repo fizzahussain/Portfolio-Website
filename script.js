@@ -1,6 +1,6 @@
 const $=(s,p=document)=>p.querySelector(s);const $$=(s,p=document)=>[...p.querySelectorAll(s)];
 const site=$('#site'),title=$('#titleScreen');let avatarMode='glasses',sound=false,lastY=window.scrollY,walkTimer;
-const avatarSrc={glasses:'media/ui/fizza-glasses.jpg',casual:'media/ui/fizza-no-glasses.jpg'};
+const avatarSrc={glasses:'media/ui/fizza-character.webp',casual:'media/ui/fizza-no-glasses.jpg'};
 $$('.player-card').forEach(card=>card.addEventListener('click',()=>{$$('.player-card').forEach(c=>{c.classList.remove('active');c.setAttribute('aria-pressed','false')});card.classList.add('active');card.setAttribute('aria-pressed','true');avatarMode=card.dataset.avatar;const footerAvatar=document.querySelector('.home-player .player-portrait');if(footerAvatar)footerAvatar.src=avatarSrc[avatarMode];tone(660,.04)}));
 function enter(mode='story'){title.style.display='none';site.classList.remove('locked');document.body.dataset.mode=mode;$('#guideAvatar').src=avatarSrc[avatarMode];setTimeout(()=>$('#about').scrollIntoView({behavior:'smooth'}),120);achievement(mode==='quick'?'QUICK EXPLORE READY':'STORY MODE STARTED')}
 $('#newGame').onclick=()=>enter('story');$('#quickExplore').onclick=()=>{enter('quick');setTimeout(openMap,240)};

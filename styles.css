@@ -261,3 +261,46 @@ main{padding-top:68px}.level{position:relative;min-height:100vh;padding:110px ma
 .crowd-walker:nth-child(5n) .walk-figure>ellipse:nth-of-type(2),.crowd-walker:nth-child(5n) .walk-figure>path:nth-of-type(1),.crowd-walker:nth-child(5n) .arms path{fill:#b77f63}
 .crowd-walker:nth-child(4n) .walk-figure>g:not(.legs):not(.arms) circle{fill:#765039}
 .crowd-walker:nth-child(9n) .walk-figure>g:not(.legs):not(.arms) circle{fill:#b47a42}
+
+
+/* Footer crowd: detailed pixel-game NPCs with varied looks, inspired by Fizza's pixel avatar. */
+.illustrated-world{overflow:hidden}
+.crowd-walker svg{shape-rendering:crispEdges;image-rendering:pixelated}
+.crowd-walker .pixel-person{transform-origin:34px 184px}
+.crowd-walker .pixel-face{stroke:#35252b;stroke-width:2.2}
+.crowd-walker .pixel-skin,.crowd-walker .pixel-arms path{fill:var(--skin,#d6a083)!important;stroke:#38252a;stroke-width:2}
+.crowd-walker .pixel-outfit{fill:var(--shirt,#7d466b)!important;stroke:#29232b;stroke-width:2.4}
+.crowd-walker .pixel-glasses{display:none}
+.crowd-walker:nth-child(3n+1) .pixel-glasses,.crowd-walker:nth-child(7n) .pixel-glasses{display:block}
+.crowd-walker:nth-child(1){--skin:#e6b99a;--shirt:#7c4264}
+.crowd-walker:nth-child(2){--skin:#9a634b;--shirt:#477b83}
+.crowd-walker:nth-child(3){--skin:#d39a78;--shirt:#bd754a}
+.crowd-walker:nth-child(4){--skin:#edc9aa;--shirt:#627b52}
+.crowd-walker:nth-child(5){--skin:#a96f55;--shirt:#a45d72}
+.crowd-walker:nth-child(6){--skin:#c98f70;--shirt:#c59a4f}
+.crowd-walker:nth-child(7){--skin:#e1b394;--shirt:#557b9a}
+.crowd-walker:nth-child(8){--skin:#81533f;--shirt:#8b7863}
+.crowd-walker:nth-child(9){--skin:#d8a17e;--shirt:#778e68}
+.crowd-walker:nth-child(10){--skin:#efc8a9;--shirt:#926b9e}
+.crowd-walker:nth-child(11){--skin:#b97c5e;--shirt:#b66f47}
+.crowd-walker:nth-child(12){--skin:#dcae91;--shirt:#5d8886}
+.crowd-walker:nth-child(13){--skin:#9a634b;--shirt:#9b6b71}
+.crowd-walker:nth-child(1) .walk-figure>path:nth-of-type(4),
+.crowd-walker:nth-child(5) .walk-figure>path:nth-of-type(4),
+.crowd-walker:nth-child(9) .walk-figure>path:nth-of-type(4){fill:#4a2a20!important}
+.crowd-walker:nth-child(2) .walk-figure>path:nth-of-type(4),
+.crowd-walker:nth-child(6) .walk-figure>path:nth-of-type(4),
+.crowd-walker:nth-child(10) .walk-figure>path:nth-of-type(4){fill:#17191f!important}
+.crowd-walker:nth-child(3) .walk-figure>path:nth-of-type(4),
+.crowd-walker:nth-child(7) .walk-figure>path:nth-of-type(4),
+.crowd-walker:nth-child(11) .walk-figure>path:nth-of-type(4){fill:#a45f37!important}
+.crowd-walker:nth-child(4) .walk-figure>path:nth-of-type(4),
+.crowd-walker:nth-child(8) .walk-figure>path:nth-of-type(4),
+.crowd-walker:nth-child(12) .walk-figure>path:nth-of-type(4){fill:#5b4132!important}
+.crowd-walker:nth-child(13) .walk-figure>path:nth-of-type(4){fill:#342b3d!important}
+.crowd-walker:nth-child(2n) .pixel-face{rx:14;ry:20}
+.crowd-walker:nth-child(3n) .pixel-person{transform:scaleX(.9)}
+.crowd-walker:nth-child(4n) .pixel-person{transform:scaleX(1.08)}
+.crowd-walker:nth-child(5n) .pixel-person{filter:saturate(1.18)}
+.crowd-walker .legs path{stroke:#24212a;stroke-width:2.3}
+.crowd-walker .arms path{stroke-linejoin:miter}

@@ -219,3 +219,45 @@ main{padding-top:68px}.level{position:relative;min-height:100vh;padding:110px ma
 .crowd-walker .walk-figure{transform-origin:34px 184px}
 .home-player{height:62%;width:clamp(100px,12vw,156px)}
 .home-player .player-portrait{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;outline:0!important;padding:0!important}
+
+
+/* Final footer polish: transparent original avatar and a varied, full-colour crowd. */
+.home-player{background:transparent!important;background-color:transparent!important;box-shadow:none!important;border:0!important;outline:0!important}
+.home-player:before,.home-player:after{content:none!important;display:none!important}
+.home-player .player-portrait{background:transparent!important;background-color:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;outline:0!important;mix-blend-mode:normal!important;object-fit:contain;image-rendering:pixelated}
+.illustrated-crowd.back-lane .crowd-walker,.illustrated-crowd.front-lane .crowd-walker{filter:none!important;opacity:1!important}
+.crowd-walker svg{filter:drop-shadow(0 2px 1px rgba(0,0,0,.12))}
+.crowd-walker .walk-figure>path:nth-of-type(1){fill:#c99f87}
+.crowd-walker .arms path{fill:#c99f87}
+.crowd-walker .walk-figure>ellipse:nth-of-type(2){fill:#d5ad95}
+.crowd-walker:nth-child(1) .walk-figure>path:nth-of-type(2){fill:#6e8d9d}
+.crowd-walker:nth-child(2) .walk-figure>path:nth-of-type(2){fill:#b87954}
+.crowd-walker:nth-child(3) .walk-figure>path:nth-of-type(2){fill:#687c65}
+.crowd-walker:nth-child(4) .walk-figure>path:nth-of-type(2){fill:#b7a1c4}
+.crowd-walker:nth-child(5) .walk-figure>path:nth-of-type(2){fill:#9a6b6b}
+.crowd-walker:nth-child(6) .walk-figure>path:nth-of-type(2){fill:#d0a45e}
+.crowd-walker:nth-child(7) .walk-figure>path:nth-of-type(2){fill:#7893a7}
+.crowd-walker:nth-child(8) .walk-figure>path:nth-of-type(2){fill:#8c806e}
+.crowd-walker:nth-child(9) .walk-figure>path:nth-of-type(2){fill:#7b8b70}
+.crowd-walker:nth-child(10) .walk-figure>path:nth-of-type(2){fill:#a27e9b}
+.crowd-walker:nth-child(11) .walk-figure>path:nth-of-type(2){fill:#bd865a}
+.crowd-walker:nth-child(12) .walk-figure>path:nth-of-type(2){fill:#668c88}
+.crowd-walker:nth-child(13) .walk-figure>path:nth-of-type(2){fill:#9a7770}
+.crowd-walker:nth-child(1) .walk-figure>path:nth-of-type(4){fill:#3b2722}
+.crowd-walker:nth-child(2) .walk-figure>path:nth-of-type(4){fill:#191b24}
+.crowd-walker:nth-child(3) .walk-figure>path:nth-of-type(4){fill:#9b5734}
+.crowd-walker:nth-child(4) .walk-figure>path:nth-of-type(4){fill:#29222d}
+.crowd-walker:nth-child(5) .walk-figure>path:nth-of-type(4){fill:#563226}
+.crowd-walker:nth-child(6) .walk-figure>path:nth-of-type(4){fill:#242b34}
+.crowd-walker:nth-child(7) .walk-figure>path:nth-of-type(4){fill:#795039}
+.crowd-walker:nth-child(8) .walk-figure>path:nth-of-type(4){fill:#2d2525}
+.crowd-walker:nth-child(9) .walk-figure>path:nth-of-type(4){fill:#a87948}
+.crowd-walker:nth-child(10) .walk-figure>path:nth-of-type(4){fill:#332c39}
+.crowd-walker:nth-child(11) .walk-figure>path:nth-of-type(4){fill:#65402c}
+.crowd-walker:nth-child(12) .walk-figure>path:nth-of-type(4){fill:#22242a}
+.crowd-walker:nth-child(13) .walk-figure>path:nth-of-type(4){fill:#4b3025}
+.crowd-walker:nth-child(3n) .walk-figure>ellipse:nth-of-type(2),.crowd-walker:nth-child(3n) .walk-figure>path:nth-of-type(1),.crowd-walker:nth-child(3n) .arms path{fill:#9e6d53}
+.crowd-walker:nth-child(4n) .walk-figure>ellipse:nth-of-type(2),.crowd-walker:nth-child(4n) .walk-figure>path:nth-of-type(1),.crowd-walker:nth-child(4n) .arms path{fill:#e0b99e}
+.crowd-walker:nth-child(5n) .walk-figure>ellipse:nth-of-type(2),.crowd-walker:nth-child(5n) .walk-figure>path:nth-of-type(1),.crowd-walker:nth-child(5n) .arms path{fill:#b77f63}
+.crowd-walker:nth-child(4n) .walk-figure>g:not(.legs):not(.arms) circle{fill:#765039}
+.crowd-walker:nth-child(9n) .walk-figure>g:not(.legs):not(.arms) circle{fill:#b47a42}

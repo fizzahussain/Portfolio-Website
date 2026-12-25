@@ -304,3 +304,22 @@ main{padding-top:68px}.level{position:relative;min-height:100vh;padding:110px ma
 .crowd-walker:nth-child(5n) .pixel-person{filter:saturate(1.18)}
 .crowd-walker .legs path{stroke:#24212a;stroke-width:2.3}
 .crowd-walker .arms path{stroke-linejoin:miter}
+
+
+/* Cohesive transitions and subtle 3D depth across the portfolio levels. */
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+.level{position:relative;transform-style:preserve-3d;perspective:1200px;transition:opacity .7s ease,transform .8s cubic-bezier(.2,.75,.25,1),filter .7s ease}
+.level:not(.level-visible){opacity:.72;transform:translateY(28px) rotateX(1.2deg);filter:saturate(.88)}
+.level.level-visible{opacity:1;transform:translateY(0) rotateX(0);filter:none}
+.level-copy,.career-year-block,.career-entry,.project-row,.project-preview,.society-card{transform-style:preserve-3d}
+.career-year-block,.society-card,.project-preview{transition:transform .35s cubic-bezier(.2,.75,.25,1),box-shadow .35s ease}
+.career-year-block:hover,.society-card:hover,.project-preview:hover{transform:translateY(-4px) rotateX(.6deg);box-shadow:0 18px 38px rgba(10,14,28,.13)}
+.career-entry{transition:transform .22s ease,background .22s ease}
+.career-entry:hover{transform:translateX(5px) translateZ(8px)}
+.project-row{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.project-row:hover{transform:translateX(4px) translateZ(8px);box-shadow:5px 5px 0 rgba(10,14,28,.12)}
+.preview-actions .paper-view,.preview-actions .paper-download{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 14px;border:2px solid #111;background:#ffe17a;color:#111;font-family:VT323,monospace;font-size:18px;text-decoration:none;box-shadow:4px 4px 0 #111;transition:transform .18s ease,box-shadow .18s ease}
+.preview-actions .paper-download{background:#f7dce8}
+.preview-actions .paper-view:hover,.preview-actions .paper-download:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #111}
+.career-year-block h3{scroll-margin-top:90px}
+@media(prefers-reduced-motion:reduce){.level,.level:not(.level-visible),.level.level-visible,.career-year-block,.career-entry,.project-row,.project-preview,.society-card{transition:none!important;transform:none!important;opacity:1!important;filter:none!important}}

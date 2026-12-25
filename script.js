@@ -57,14 +57,14 @@ const career={
 ['STEM Tutor','My Tutor Source · 2025 to Nov 2026 · Teaching Business Studies, Economics, and Computer Science','TEACHING'],
 ['Founder & Lead Tutor','MindCraft Tuition · 2026 to Present','TEACHING / LEADERSHIP']
 ],
+'Upcoming · 2027':[['Tutor','MIXT Academy · Starting January 2027','TEACHING']],
 '2025':[
 ['Web Development Trainee','MicroMerger','SOFTWARE'],
 ['Lead Graphics Designer','Nerdy Labs','DESIGN'],
 ['Tech & Creatives Intern','Unmute Pakistan','TECH / CREATIVE'],
 ['Introduction to Technology Apprenticeship Simulation','Accenture UK','TECHNOLOGY']
 ],
-'2024':[['Data Analytics Intern','Sahl Pakistan','DATA']],
-'Upcoming · 2027':[['Tutor','MIXT Academy · Starting January 2027','TEACHING']]
+'2024':[['Data Analytics Intern','Sahl Pakistan','DATA']]
 }
 $('#careerTimeline').innerHTML=Object.entries(career).map(([year,items])=>`<section class="career-year-block"><h3>${year}</h3>${items.map(x=>{const parts=x[1].split(' · ');const company=parts.shift();const details=parts.join(' · ');return `<div class="career-entry"><div class="career-copy"><b class="career-company">${company}</b><strong class="career-role">${x[0]}</strong>${details?`<span class="career-details">${details}</span>`:''}</div><small>${x[2]}</small></div>`}).join('')}</section>`).join('');
 const societies=[

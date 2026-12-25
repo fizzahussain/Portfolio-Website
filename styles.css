@@ -370,3 +370,5 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 @media(max-width:1200px){.guide-experience{width:218px}.guide-experience .guide-avatar-wrap{width:100px;height:138px}.guide-quest,.guide-experience .guide-bubble{width:198px}}
 @media(max-width:850px){.guide-experience{display:none}.achievement{right:12px;bottom:76px;width:calc(100vw - 24px)}}
 @media(prefers-reduced-motion:reduce){.guide-quest,.achievement{animation:none}}
+
+.achievement #achievementName{display:block;margin-top:9px;font:10px 'Press Start 2P';line-height:1.55;color:#fff;text-transform:uppercase}.achievement #achievementText{display:block;margin-top:7px;font:19px/1.25 'VT323';color:#e8e5ff}

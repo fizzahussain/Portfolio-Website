@@ -61,6 +61,13 @@
       <div class="guide-avatar-wrap"><img id="guideAvatar" src="media/ui/fizza-glasses.jpg" alt="Pixel avatar of Fizza"></div>
       <div class="guide-shadow"></div>
       <div class="guide-bubble"><span id="guideLevel">LEVEL 01</span><p id="guideText">hi. i’m fizza. come look around.</p></div>
+      <div id="guideQuest" class="guide-quest hidden">
+        <span class="quest-kicker">SIDE QUEST // 06</span>
+        <strong>EXPERIENCE LOG</strong>
+        <p>Different rooms. Different skills. One evolving toolkit.</p>
+        <div class="quest-skills"><i>AI + DATA</i><i>ANALYTICS</i><i>TEACHING</i><i>CREATIVE</i></div>
+        <div class="quest-foot"><span>QUEST STATUS</span><b>IN PROGRESS</b></div>
+      </div>
     </aside>
 
     <aside id="mapPanel" class="map-panel hidden" aria-label="Portfolio map">
@@ -563,7 +570,7 @@
         <form id="chatForm" class="chat-form"><label for="chatInput">Leave a message</label><textarea id="chatInput" rows="2" maxlength="1200" placeholder="Write a little note..." required></textarea><button type="submit">OPEN EMAIL DRAFT ↗</button></form><p class="chat-note">Your message opens in your email app. Nothing is sent automatically.</p>
       </section>
     </div>
-    <div id="achievement" class="achievement hidden"><b>ACHIEVEMENT UNLOCKED</b><span id="achievementText"></span></div>
+    <div id="achievement" class="achievement hidden"><b id="achievementTitle">ACHIEVEMENT UNLOCKED</b><span id="achievementText"></span></div>
     <div id="demoOverlay" class="demo-overlay hidden" aria-hidden="true"><div class="demo-window os-window"><div class="window-bar"><span id="demoTitle">MEDIA_PLAYER.EXE</span><button id="demoClose">×</button></div><video id="demoVideo" controls playsinline preload="metadata"></video><div class="demo-footer"><span id="demoMeta"></span><b>ESC TO CLOSE</b></div></div></div>
   </div>
   <script src="script.js"></script>

@@ -9,19 +9,19 @@ $('#soundButton').onclick=()=>{sound=!sound;$('#soundButton').textContent=`SFX $
 document.addEventListener('click',e=>{if(e.target.closest('button,a,.art-frame,.project-row'))tone(530,.035)});
 function tick(){$('#clock').textContent=new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}tick();setInterval(tick,30000);
 function openMap(){$('#mapPanel').classList.remove('hidden');tone(430,.05)}$('#mapButton').onclick=openMap;$('#closeMap').onclick=()=>$('#mapPanel').classList.add('hidden');$$('.map-grid a').forEach(a=>a.onclick=()=>$('#mapPanel').classList.add('hidden'));
-let achTimer;function achievement(title,detail='A new part of the portfolio has opened.'){clearTimeout(achTimer);$('#achievementTitle').textContent=title;$('#achievementText').textContent=detail;$('#achievement').classList.remove('hidden');achTimer=setTimeout(()=>$('#achievement').classList.add('hidden'),4200)}
+let achTimer;function achievement(name,detail='A little milestone for the curious.'){clearTimeout(achTimer);$('#achievementName').textContent=name;$('#achievementText').textContent=detail;$('#achievement').classList.remove('hidden');achTimer=setTimeout(()=>$('#achievement').classList.add('hidden'),4200)}
 const achievementCopy={
-'about':['PLAYER PROFILE','A little context before the quests: data science, curiosity, and a habit of learning by making.'],
-'ai':['AI LAB UNLOCKED','Explore the systems work: document intelligence, retrieval, evaluation, and practical AI engineering.'],
-'data':['DATA LAB UNLOCKED','From messy datasets to patterns, models, and decisions that can be explained.'],
-'projects':['PROJECT ARCHIVE OPEN','Browse the builds, inspect the folders, and open the repositories for the full story.'],
-'academics':['KNOWLEDGE ARCHIVE OPEN','Coursework, foundations, and the theory behind the things I build.'],
-'experience':['EXPERIENCE QUEST UNLOCKED','AI engineering, analytics, teaching, and creative work. Different roles, one growing toolkit.'],
-'community':['PARTY QUEST UNLOCKED','Leadership, student communities, events, and the people who make ambitious work possible.'],
-'art':['CREATIVE STUDIO OPEN','A reminder that making things is not limited to code.'],
-'sidequests':['SIDE QUESTS FOUND','The interests and experiments that keep curiosity switched on.'],
-'contact':['CONNECTION POINT REACHED','You made it to the useful part. Send a message or find me elsewhere.'],
-'goodbye':['WORLD EXPLORER BADGE','You made it to the end. Thanks for spending a little time in my world.']
+'about':['THE LORE DROP','Every good adventure starts with a little context.'],
+'ai':['SYSTEMS THINKER','You like knowing what happens under the hood, not just seeing a shiny result.'],
+'data':['PATTERN SPOTTER','You stayed curious long enough for the signal to emerge from the noise.'],
+'projects':['MAKER MODE','Ideas are nice. Making them real is the fun part.'],
+'academics':['KNOWLEDGE STACKED','Another layer added to the foundations. The interesting questions start here.'],
+'experience':['MULTICLASS ACHIEVEMENT','Different paths, unexpected overlaps. Turns out range is its own kind of strength.'],
+'community':['GOOD PARTY MEMBER','Big things get built with people. Thanks for being part of the world.'],
+'art':['CREATIVE SIDE QUEST','A little proof that not every good idea needs to compile.'],
+'sidequests':['CURIOSITY HAS NO MAP','You took the scenic route. It counts.'],
+'contact':['NEW CONNECTION','The best side quests sometimes start with a hello.'],
+'goodbye':['CREDITS ROLLED','You made it to the end. Thanks for exploring; the next chapter is still loading.']
 };
 const aiSteps=[
 ['INGEST_01','Messy inputs are where the real system starts.','Documents, scanned pages, voice, and structured files first need to become trustworthy machine-readable inputs.',['PyMuPDF','DOCX','CSV','HTML','JSON'],'[OK] file channels mounted\n[OK] metadata preserved\n[WAIT] understand'],

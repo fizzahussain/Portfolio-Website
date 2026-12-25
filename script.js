@@ -64,7 +64,7 @@ const career={
 ['Introduction to Technology Apprenticeship Simulation','Accenture UK','TECHNOLOGY']
 ],
 '2024':[['Data Analytics Intern','Sahl Pakistan','DATA']],
-'2027':[['Tutor','MIXT Academy · Starting January 2027','TEACHING']]
+'Upcoming · 2027':[['Tutor','MIXT Academy · Starting January 2027','TEACHING']]
 }
 $('#careerTimeline').innerHTML=Object.entries(career).map(([year,items])=>`<section class="career-year-block"><h3>${year}</h3>${items.map(x=>{const parts=x[1].split(' · ');const company=parts.shift();const details=parts.join(' · ');return `<div class="career-entry"><div class="career-copy"><b class="career-company">${company}</b><strong class="career-role">${x[0]}</strong>${details?`<span class="career-details">${details}</span>`:''}</div><small>${x[2]}</small></div>`}).join('')}</section>`).join('');
 const societies=[

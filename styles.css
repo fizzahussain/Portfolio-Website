@@ -323,3 +323,26 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .preview-actions .paper-view:hover,.preview-actions .paper-download:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #111}
 .career-year-block h3{scroll-margin-top:90px}
 @media(prefers-reduced-motion:reduce){.level,.level:not(.level-visible),.level.level-visible,.career-year-block,.career-entry,.project-row,.project-preview,.society-card{transition:none!important;transform:none!important;opacity:1!important;filter:none!important}}
+
+
+/* Visibility and alignment fixes: vivid timeline, no tilted experience panel. */
+.level:not(.level-visible){opacity:1;transform:translateY(14px);filter:none}
+.level.level-visible{opacity:1;transform:none;filter:none}
+.level-experience{background:linear-gradient(135deg,#171a36 0%,#20244b 58%,#29204b 100%);color:#fff}
+.level-experience .level-tag{color:#ffe27a}
+.level-experience h2 em{color:#ffbd86}
+.level-experience .lead{color:#f0edff}
+.level-experience .career-timeline:before{background:#ff9b6b;width:4px}
+.level-experience .career-year-block:before{background:#ffe27a;border-color:#171a36;box-shadow:0 0 0 3px rgba(255,226,122,.24)}
+.level-experience .career-year-block>h3{color:#ffe27a;text-shadow:0 1px 0 #5b3c12}
+.level-experience .career-entry{border-bottom:1px solid rgba(255,255,255,.25)}
+.level-experience .career-entry b{color:#fff;font-size:19px}
+.level-experience .career-entry .career-role{color:#ffcf9f;font-size:17px}
+.level-experience .career-entry .career-details{display:block;color:#e5e3fa;font-size:15px;line-height:1.55;margin-top:5px}
+.level-experience .career-entry small{color:#a8f0c5;font-size:17px;font-weight:700}
+.level-experience .career-year-block,.level-experience .career-entry{transform:none!important}
+.level-experience .career-year-block:hover{transform:translateY(-2px)!important;box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.achievement{z-index:920;right:22px;bottom:88px;max-width:min(420px,calc(100vw - 36px));min-width:min(300px,calc(100vw - 36px));background:#171a36;color:#fff;border-color:#ffe27a;box-shadow:6px 6px 0 rgba(0,0,0,.5)}
+.achievement b{color:#ffe27a}
+.chat-widget{z-index:850}
+@media(max-width:520px){.achievement{right:12px;bottom:76px;min-width:0;width:calc(100vw - 24px)}}
